@@ -1,0 +1,26 @@
+<%- include('header') %>
+
+<section>
+	<h2>Add Transaction</h2>
+	<form action="/add" method="post">
+		<label>Title</label>
+		<input type="text" name="title" required>
+
+		<label>Amount</label>
+		<input type="number" name="amount" step="0.01" required>
+
+		<label>Type</label>
+		<select name="type">
+			<option value="Income">Income</option>
+			<option value="Expense">Expense</option>
+		</select>
+
+		<label>Date</label>
+		<input type="date" name="date" required>
+
+		<button type="submit">Add</button>
+	</form>
+</section>
+
+<%- include('footer') %>
+
